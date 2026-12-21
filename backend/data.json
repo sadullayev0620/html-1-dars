@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "nomi": "HTML5 va Semantik teglar asoslari",
+    "kategoriya": "frontend",
+    "oqishVaqti": 5,
+    "mavjud": true,
+    "rasm": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=600",
+    "teglar": [
+      "html5",
+      "seo",
+      "boshlangich"
+    ],
+    "matn": "Semantik teglar (<header>, <article>, <aside>) sahifa tuzilmasini qidiruv tizimlari va dasturchilar uchun tushunarli qiladi."
+  },
+  {
+    "id": 2,
+    "nomi": "CSS Flexbox va Grid farqlari",
+    "kategoriya": "frontend",
+    "oqishVaqti": 8,
+    "mavjud": true,
+    "rasm": "https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?w=600",
+    "teglar": [
+      "css",
+      "flexbox",
+      "grid"
+    ],
+    "matn": "Flexbox bir o'lchamli, Grid esa ikki o'lchamli maketlar yaratish uchun qulay vosita."
+  },
+  {
+    "id": 3,
+    "nomi": "JavaScript Massiv metodlari",
+    "kategoriya": "javascript",
+    "oqishVaqti": 12,
+    "mavjud": true,
+    "rasm": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600",
+    "teglar": [
+      "javascript",
+      "array",
+      "es6"
+    ],
+    "matn": "map, filter, reduce va find metodlari ma'lumotlar bilan ishlashni ancha qulaylashtiradi."
+  },
+  {
+    "id": 5,
+    "nomi": "Node.js va Express asoslari",
+    "kategoriya": "backend",
+    "oqishVaqti": 15,
+    "mavjud": true,
+    "rasm": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=600",
+    "teglar": [
+      "nodejs",
+      "express",
+      "api"
+    ],
+    "matn": "Express yordamida qisqa kod bilan tezkor REST API serverlarini yaratish mumkin."
+  },
+  {
+    "id": 1797838568704,
+    "nomi": "web dasturlash",
+    "kategoriya": "frontend",
+    "oqishVaqti": 10,
+    "mavjud": true,
+    "rasm": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=600",
+    "teglar": [
+      "yangi"
+    ],
+    "matn": "Maqola matni tez kunda qo'shiladi."
+  }
+]
