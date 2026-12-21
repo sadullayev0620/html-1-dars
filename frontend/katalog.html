@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maqolalar katalogi — Sardor's Blog</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <header>
+    <div class="navbar">
+      <a href="index.html" class="logo">Sardor's Blog</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="katalog.html" class="active">Maqolalar</a></li>
+          <li><a href="api-sahifa.html">Tashqi API</a></li>
+          <li><a href="aloqa.html">Bog'lanish</a></li>
+          <li><button id="theme-toggle" class="theme-btn" type="button">🌙 Tungi rejim</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container content-wrapper">
+    <main class="main-content">
+      <h1>Maqolalar katalogi</h1>
+
+      <!-- Statistika paneli -->
+      <section class="stats-grid" style="display: flex; gap: 15px; flex-wrap: wrap; margin: 15px 0;">
+        <div class="card" style="flex: 1; min-width: 150px;">
+          <strong>Jami maqolalar:</strong>
+          <p id="stat-jami">0 ta</p>
+        </div>
+        <div class="card" style="flex: 1; min-width: 150px;">
+          <strong>O'rtacha o'qish vaqti:</strong>
+          <p id="stat-ortacha">0 daqiqa</p>
+        </div>
+        <div class="card" style="flex: 1; min-width: 200px;">
+          <strong>Eng uzun maqola:</strong>
+          <p id="stat-eng-uzun">-</p>
+        </div>
+      </section>
+
+      <!-- Yangi maqola qo'shish formasi (POST) -->
+      <section class="card" style="margin: 20px 0;">
+        <h2>Yangi maqola qo'shish</h2>
+        <form id="yangi-maqola-form" style="display: grid; gap: 10px; margin-top: 10px;">
+          <input type="text" id="yangi-nomi" placeholder="Maqola nomi *" style="padding: 8px;">
+          <select id="yangi-kategoriya" style="padding: 8px;">
+            <option value="frontend">frontend</option>
+            <option value="javascript">javascript</option>
+            <option value="backend">backend</option>
+            <option value="database">database</option>
+            <option value="tools">tools</option>
+          </select>
+          <input type="number" id="yangi-vaqt" placeholder="O'qish vaqti (daqiqa) *" min="1" style="padding: 8px;">
+          <input type="text" id="yangi-teglar" placeholder="Teglar (vergul bilan, masalan: api, express)" style="padding: 8px;">
+          <textarea id="yangi-matn" rows="3" placeholder="Qisqacha matn..." style="padding: 8px;"></textarea>
+          <button type="submit" id="qoshish-btn" style="padding: 10px; cursor: pointer;">+ Maqola qo'shish</button>
+        </form>
+        <p id="forma-holat" style="font-weight: bold; margin-top: 8px;"></p>
+      </section>
+
+      <!-- Qidiruv, filtr va saralash -->
+      <section class="controls" style="display: flex; gap: 10px; flex-wrap: wrap; margin: 20px 0;">
+        <input type="text" id="qidiruv" placeholder="Qidiruv..." style="flex: 1; min-width: 180px; padding: 8px;">
+        <select id="kategoriya-filtr" style="padding: 8px;">
+          <option value="barchasi">Barcha kategoriyalar</option>
+          <option value="frontend">frontend</option>
+          <option value="javascript">javascript</option>
+          <option value="backend">backend</option>
+          <option value="database">database</option>
+          <option value="tools">tools</option>
+        </select>
+        <select id="saralash" style="padding: 8px;">
+          <option value="standart">Standart tartib</option>
+          <option value="vaqt-osish">Vaqti: qisqadan uzunga</option>
+          <option value="vaqt-kamayish">Vaqti: uzundan qisqaga</option>
+          <option value="nom-alifbo">Nomi: A–Z</option>
+        </select>
+      </section>
+
+      <p>Ko'rsatilmoqda: <strong id="korsatilgan-soni">0</strong> ta maqola</p>
+      <p id="server-holat" style="font-weight: bold; margin: 10px 0;"></p>
+
+      <!-- Kartalar chiqadigan konteyner -->
+      <div id="maqolalar-konteyner" class="card-grid"></div>
+    </main>
+  </div>
+
+  <!-- Modal oyna -->
+  <div id="modal-oyna" class="modal" hidden>
+    <div class="modal-content">
+      <button id="modal-yopish" type="button" class="modal-close">&times;</button>
+      <img id="modal-rasm" src="" alt="" class="card-img">
+      <span id="modal-kategoriya" class="badge"></span>
+      <h2 id="modal-sarlavha"></h2>
+      <p id="modal-vaqt"></p>
+      <p id="modal-matn"></p>
+      <p id="modal-teglar" class="card-tags"></p>
+    </div>
+  </div>
+
+  <a href="#top" class="back-to-top" title="Yuqoriga qaytish">&#8593;</a>
+
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-col">
+        <h3>Sardorbek Sadullayev</h3>
+        <p>Web dasturlashga kirish fani bo'yicha 5-amaliy ish loyihasi.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Tezkor havolalar</h3>
+        <p>
+          <a href="index.html" style="color: white;">Bosh sahifa</a> |
+          <a href="katalog.html" style="color: white;">Maqolalar</a> |
+          <a href="api-sahifa.html" style="color: white;">Tashqi API</a>
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Shaxsiy Blog. Barcha huquqlar himoyalangan.
+    </div>
+  </footer>
+
+  <!-- DIQQAT: data.js olib tashlandi, ma'lumotlar endi serverdan keladi -->
+  <script src="js/katalog.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
