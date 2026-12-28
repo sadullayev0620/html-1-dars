@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tashqi API — Ob-havo ma'lumotlari</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <header>
+    <div class="navbar">
+      <a href="index.html" class="logo">Sardor's Blog</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="katalog.html">Maqolalar</a></li>
+          <li><a href="api-sahifa.html" class="active">Tashqi API</a></li>
+          <li><a href="aloqa.html">Bog'lanish</a></li>
+          <li><button id="theme-toggle" class="theme-btn" type="button">🌙 Tungi rejim</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container content-wrapper">
+    <main class="main-content">
+      <section>
+        <h1>Shahar ob-havosi (Open-Meteo API)</h1>
+        <p>Shahar nomini kiriting (masalan: <strong>Urgench</strong>, <strong>Tashkent</strong>, <strong>Samarkand</strong>, <strong>London</strong>).</p>
+
+        <form id="api-form" style="display: flex; gap: 10px; margin: 20px 0; flex-wrap: wrap;">
+          <input
+            type="text"
+            id="shahar-input"
+            placeholder="Shahar nomini kiriting..."
+            style="flex: 1; min-width: 220px; padding: 10px;"
+            required
+          >
+          <button type="submit" id="qidirish-btn" style="padding: 10px 20px; cursor: pointer;">
+            Qidirish
+          </button>
+        </form>
+
+        <p id="holat" style="font-weight: bold; margin: 10px 0;"></p>
+        <div id="api-natija" class="card-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <a href="#top" class="back-to-top" title="Yuqoriga qaytish">&#8593;</a>
+
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-col">
+        <h3>Sardorbek Sadullayev</h3>
+        <p>Web dasturlashga kirish fani bo'yicha 5-amaliy ish loyihasi.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Tezkor havolalar</h3>
+        <p>
+          <a href="index.html" style="color: white;">Bosh sahifa</a> |
+          <a href="katalog.html" style="color: white;">Maqolalar</a> |
+          <a href="api-sahifa.html" style="color: white;">Tashqi API</a>
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Shaxsiy Blog. Barcha huquqlar himoyalangan.
+    </div>
+  </footer>
+
+  <script src="js/ui.js"></script>
+  <script src="js/tashqi-api.js"></script>
+</body>
+</html>
